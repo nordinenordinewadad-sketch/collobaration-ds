@@ -2,20 +2,21 @@
 
 A simple console application for organizing daily tasks.
 
-## Current features
+## Features
 
 - Add a task with a numbered title.
-- Display all saved tasks.
-- Reject an empty task title.
+- Reject empty task titles.
+- Display all tasks, with a clear message when the list is empty.
+- Search task titles by keyword.
 - Keep tasks in a Python list while the program is running.
+- Use a repeating menu until the user exits.
 
 ## Steps completed
 
-1. Created the single-file application in `main.py`.
-2. Added a menu that repeats until the user exits.
-3. Implemented task creation and task display.
-
-Keyword search is the next planned feature.
+1. Built the console menu and task list in the single file `main.py`.
+2. Added task creation and display.
+3. Added keyword search and empty-input handling.
+4. Documented the project and the run instructions.
 
 ## How to run in Visual Studio Code
 
