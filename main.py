@@ -31,9 +31,11 @@ def search_tasks():
         print("Search keyword cannot be empty.")
         return
 
+    normalized_keyword = keyword.casefold()
     matches = []
+
     for task in tasks:
-        if keyword in task["title"]:
+        if normalized_keyword in task["title"].casefold():
             matches.append(task)
 
     if not matches:
