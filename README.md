@@ -1,3 +1,7 @@
+## Git workflow
+
+`git status` checks the working tree, `git add` prepares selected changes, `git commit` records them in the local history, and `git push` publishes those commits to GitHub.
+
 # Python Task Manager
 
 A simple console application for organizing daily tasks.
