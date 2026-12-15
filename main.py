@@ -25,21 +25,43 @@ def display_tasks():
         print(f"{task['number']}. {task['title']}")
 
 
+def search_tasks():
+    keyword = input("Search keyword: ").strip()
+    if not keyword:
+        print("Search keyword cannot be empty.")
+        return
+
+    matches = []
+    for task in tasks:
+        if keyword in task["title"]:
+            matches.append(task)
+
+    if not matches:
+        print("No tasks matched your search.")
+        return
+
+    print("\nMatching tasks:")
+    for task in matches:
+        print(f"{task['number']}. {task['title']}")
+
+
 def main():
     while True:
         print("\n=== TASK MANAGER ===")
-        print("1. Add a task   2. Display tasks   0. Exit")
+        print("1. Add a task   2. Display   3. Search   0. Exit")
         choice = input("Your choice: ").strip()
 
         if choice == "1":
             add_task()
         elif choice == "2":
             display_tasks()
+        elif choice == "3":
+            search_tasks()
         elif choice == "0":
             print("Goodbye!")
             break
         else:
-            print("Invalid option. Please choose 1, 2, or 0.")
+            print("Invalid option. Please choose 1, 2, 3, or 0.")
 
 
 if __name__ == "__main__":
